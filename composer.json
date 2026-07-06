@@ -1,0 +1,6 @@
+{
+  "require": {
+    "lichtner/fluentpdo": "dev-master",
+    "envms/fluentpdo": "^2.2.0"
+  }
+}
